@@ -1,0 +1,15 @@
+# Encrypt all files in secrets/ directory
+secrets/** filter=git-crypt diff=git-crypt
+
+# Encrypt specific file types
+*.key filter=git-crypt diff=git-crypt
+*.pem filter=git-crypt diff=git-crypt
+*.p12 filter=git-crypt diff=git-crypt
+
+# Encrypt specific files
+config/database.yml filter=git-crypt diff=git-crypt
+.env.production filter=git-crypt diff=git-crypt
+
+# Encrypt files with specific patterns
+*secret* filter=git-crypt diff=git-crypt
+*private* filter=git-crypt diff=git-crypt
